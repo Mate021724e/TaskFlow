@@ -1,0 +1,149 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Розробити компонентну архітектуру",
+      "description": "Спланувати ієрархію компонентів для головної сторінки застосунку",
+      "status": "in_progress",
+      "priority": "high",
+      "projectId": "1",
+      "tagIds": [
+        "1",
+        "2"
+      ],
+      "dueDate": "2025-06-15",
+      "createdAt": "2025-05-01T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "title": "Налаштувати Redux Toolkit",
+      "description": "Створити store, slices для auth та ui стану",
+      "status": "done",
+      "priority": "high",
+      "projectId": "1",
+      "tagIds": [
+        "1"
+      ],
+      "dueDate": "2025-05-20",
+      "createdAt": "2025-05-02T09:00:00Z"
+    },
+    {
+      "id": "3",
+      "title": "Інтегрувати TanStack Query",
+      "description": "Підключити бібліотеку для управління серверним станом",
+      "status": "done",
+      "priority": "medium",
+      "projectId": "1",
+      "tagIds": [
+        "1",
+        "3"
+      ],
+      "dueDate": "2025-05-25",
+      "createdAt": "2025-05-03T08:30:00Z"
+    },
+    {
+      "id": "4",
+      "title": "Написати документацію до API",
+      "description": "Задокументувати всі ендпоінти та типи даних",
+      "status": "todo",
+      "priority": "low",
+      "projectId": "2",
+      "tagIds": [
+        "4"
+      ],
+      "dueDate": "2025-07-01",
+      "createdAt": "2025-05-04T11:00:00Z"
+    },
+    {
+      "id": "5",
+      "title": "Реалізувати фільтрацію задач",
+      "description": "Додати фільтри за статусом, пріоритетом та тегами",
+      "status": "done",
+      "priority": "medium",
+      "projectId": "1",
+      "tagIds": [
+        "1",
+        "2"
+      ],
+      "dueDate": "2025-06-10",
+      "createdAt": "2025-05-05T14:00:00Z"
+    },
+    {
+      "id": "6",
+      "title": "Покрити тестами хуки",
+      "description": "Написати unit-тести для кастомних хуків",
+      "status": "todo",
+      "priority": "medium",
+      "projectId": "2",
+      "tagIds": [
+        "3",
+        "4"
+      ],
+      "dueDate": "2025-06-20",
+      "createdAt": "2025-05-06T09:00:00Z"
+    },
+    {
+      "id": "7",
+      "title": "Оптимізувати рендеринг списку",
+      "description": "Застосувати React.memo та useCallback для TaskCard",
+      "status": "todo",
+      "priority": "high",
+      "projectId": "1",
+      "tagIds": [
+        "1",
+        "2"
+      ],
+      "dueDate": "2025-06-05",
+      "createdAt": "2025-05-07T10:00:00Z"
+    },
+    {
+      "id": "8",
+      "title": "Підготувати презентацію",
+      "description": "Скласти слайди для захисту курсової роботи",
+      "status": "done",
+      "priority": "low",
+      "projectId": "2",
+      "tagIds": [],
+      "dueDate": "2025-05-30",
+      "createdAt": "2025-05-08T08:00:00Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "name": "TaskFlow Frontend",
+      "description": "Розробка клієнтської частини менеджера задач",
+      "color": "#3b82f6",
+      "createdAt": "2025-05-01T08:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "Курсова робота",
+      "description": "Підготовка матеріалів для захисту",
+      "color": "#8b5cf6",
+      "createdAt": "2025-05-01T08:00:00Z"
+    }
+  ],
+  "tags": [
+    {
+      "id": "1",
+      "name": "React",
+      "color": "#61dafb"
+    },
+    {
+      "id": "2",
+      "name": "TypeScript",
+      "color": "#3178c6"
+    },
+    {
+      "id": "3",
+      "name": "Testing",
+      "color": "#22c55e"
+    },
+    {
+      "id": "4",
+      "name": "Документація",
+      "color": "#f59e0b"
+    }
+  ]
+}
